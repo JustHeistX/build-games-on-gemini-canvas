@@ -1,42 +1,57 @@
-# Katalog 6 Mekanik Game Kelas yang Terbukti Berhasil di Gemini Canvas
+# Katalog 9 Mekanik Game Kelas yang Terbukti Berhasil di Gemini Canvas
 
-Gunakan katalog ini di Tahap 2 saat menawarkan 3 pilihan konsep game kepada pengguna. Pilih 3 mekanik yang paling cocok dengan jenjang usia, mata pelajaran, dan perangkat yang dipakai di kelas.
+Gunakan katalog ini di Tahap 2 saat menawarkan 3 pilihan konsep game kepada pengguna. Pilih 3 mekanik yang paling cocok dengan jenjang usia, mata pelajaran, dan perangkat di kelas.
 
 ## 1. Tangkap Jawaban (Catch / Pop the Right One)
 
-- **Cara main:** Soal muncul di bagian atas layar. Benda-benda berisi pilihan jawaban (balon naik, bintang jatuh, ikan berenang, atau buah) bergerak pelan di layar. Anak mengklik/mengetuk benda dengan jawaban yang benar.
-- **Cocok untuk:** PAUD/TK (kecepatan sangat pelan), SD Kelas 1-3, SD Kelas 4-6.
-- **Pelajaran yang pas:** Berhitung cepat, mengenal huruf/angka, kosakata bahasa Inggris, klasifikasi hewan/tumbuhan.
-- **Alasan kuat di Canvas:** Sangat visual, seru dimainkan bersama di proyektor maupun disentuh di tablet, dan kodenya ringan.
+- **Cara main:** Soal muncul di atas layar. Benda berisi pilihan jawaban (balon naik, bintang jatuh, ikan berenang, atau buah) bergerak pelan di layar. Siswa mengetuk benda dengan jawaban yang benar.
+- **Cocok untuk:** PAUD/TK (gerak sangat pelan), SD Kelas 1-6.
+- **Pelajaran yang pas:** Mengenal warna/bentuk/huruf, berhitung cepat, kosakata bahasa Inggris/Arab/Jawa, klasifikasi hewan.
 
 ## 2. Sortir ke Keranjang (Category Sorter)
 
-- **Cara main:** Muncul satu kartu benda/kata/soal di tengah layar. Di bagian bawah ada 2 atau 3 keranjang/kotak kategori besar. Anak mengklik keranjang yang tepat (lebih aman dan mudah daripada drag-and-drop yang kadang macet di proyektor/HP, atau dukung keduanya).
-- **Cocok untuk:** PAUD/TK (2 kategori: misalnya buah vs sayur, besar vs kecil), SD Kelas 1-6 (2-3 kategori: misalnya padat/cair/gas, herbivora/karnivora/omnivora, kata benda/kata kerja).
-- **Alasan kuat di Canvas:** Nol risiko bug fisika, aturan sangat jelas, dan langsung melatih pemahaman konsep klasifikasi.
+- **Cara main:** Satu kartu benda/kata/pernyataan muncul di tengah layar. Di bawah ada 2 atau 3 keranjang kategori besar. Siswa mengklik keranjang yang tepat (lebih stabil di proyektor dan HP daripada drag-and-drop).
+- **Cocok untuk:** PAUD/TK (2 kategori), SD Kelas 1-6, SMP/SMA (2-3 kategori konsep).
+- **Pelajaran yang pas:** Buah vs sayur, benda padat/cair/gas, herbivora/karnivora/omnivora, fakta vs opini, kata benda/kerja/sifat.
 
 ## 3. Petualangan Peta / Misi Pos (Adventure Map)
 
-- **Cara main:** Karakter lucu (misalnya astronot, kelinci, atau kapal selam) berjalan melewati 5-10 pos di peta bergambar. Setiap pos membuka satu tantangan/soal. Jika benar, karakter melompat maju ke pos berikutnya sampai mencapai peti harta karun.
-- **Cocok untuk:** SD Kelas 1-3 dan SD Kelas 4-6.
-- **Pelajaran yang pas:** Semua mata pelajaran (Matematika, IPA, IPS, PPKn, Bahasa Indonesia, Agama).
-- **Alasan kuat di Canvas:** Mengubah latihan soal biasa menjadi cerita petualangan yang bikin anak semangat menyelesaikan sampai pos terakhir.
+- **Cara main:** Karakter maskot berjalan melewati 5-10 pos di peta bergambar (planet, pulau, atau hutan). Setiap pos membuka satu tantangan. Jawaban benar membuat karakter melompat maju menuju peti harta karun.
+- **Cocok untuk:** SD Kelas 1-6.
+- **Pelajaran yang pas:** Matematika, IPA, IPS, PPKn, Bahasa Indonesia, Agama.
 
 ## 4. Cocokkan Pasangan (Memory / Pair Match)
 
-- **Cara main:** Deretan kartu besar di layar (bisa mode terbuka untuk PAUD/TK, atau mode kartu tertutup untuk SD). Anak memilih 2 kartu yang berpasangan, misalnya gambar + nama, soal perkalian + hasil, atau kata Indonesia + bahasa Inggris.
-- **Cocok untuk:** PAUD/TK (4-6 kartu terbuka atau 4 kartu tertutup), SD Kelas 1-6 (8-12 kartu).
-- **Alasan kuat di Canvas:** Melatih daya ingat sekaligus materi pelajaran, sangat mudah dipandu guru di proyektor dengan menomori setiap kartu (1, 2, 3, dst.).
+- **Cara main:** Deretan kartu besar bernomor di layar (mode terbuka untuk PAUD/TK, mode kartu tertutup untuk SD/SMP). Siswa memilih 2 kartu yang berpasangan.
+- **Cocok untuk:** PAUD/TK (4-6 kartu), SD Kelas 1-6 dan SMP (8-12 kartu).
+- **Pelajaran yang pas:** Gambar + nama, perkalian + hasil, kosakata Indonesia + Inggris/Jawa (Ngoko-Krama), unsur + lambang kimia.
 
-## 5. Adu Cepat 2 Tim di Kelas (Classroom Team Battle / Tug of War)
+## 5. Adu Cepat 2 Tim di Kelas (Classroom Tug-of-War)
 
-- **Cara main:** Khusus untuk proyektor kelas. Layar terbagi dua (Tim Merah vs Tim Biru, atau animasi tarik tambang di tengah). Guru membacakan soal, atau soal muncul di tengah, lalu tim yang menjawab benar mendapat poin dan menarik tali lebih dekat ke sisi mereka.
-- **Cocok untuk:** SD Kelas 1-6 saat bermain berkelompok di depan kelas.
+- **Cara main:** Khusus proyektor kelas. Layar menampilkan arena tarik tambang antara Tim Merah dan Tim Biru. Setiap soal yang dijawab benar membuat tim tersebut menarik tali lebih dekat ke sisi mereka.
+- **Cocok untuk:** SD Kelas 1-6 dan SMP/SMA saat bermain berkelompok.
 - **Pelajaran yang pas:** Review materi sebelum ulangan, kuis harian, matematika, pengetahuan umum.
-- **Alasan kuat di Canvas:** Tidak butuh multiplayer internet; cukup satu layar proyektor dengan interaksi guru dan murid yang sangat hidup.
 
 ## 6. Susun & Rakit Urutan (Sequence / Word Builder)
 
-- **Cara main:** Potongan balok acak muncul di bawah layar. Anak mengklik balok secara berurutan untuk menyusun jawaban yang benar (membentuk kata, menyusun angka terkecil ke terbesar, atau mengurutkan proses seperti daur hidup kupu-kupu dan siklus air).
-- **Cocok untuk:** TK (menyusun angka 1-5 atau huruf kata sederhana 3-4 huruf), SD Kelas 1-6 (menyusun kalimat, pecahan, atau tahapan IPA/Sejarah).
-- **Alasan kuat di Canvas:** Mengaktifkan logika urutan tanpa bergantung pada mengetik di keyboard.
+- **Cara main:** Potongan balok acak muncul di bawah layar. Siswa mengklik balok secara berurutan untuk menyusun jawaban yang benar.
+- **Cocok untuk:** TK (angka 1-5 atau kata 3-4 huruf), SD Kelas 1-6, SMP/SMA (tahapan proses/kronologi).
+- **Pelajaran yang pas:** Mengeja kata, mengurutkan bilangan, daur hidup hewan, siklus air, kronologi sejarah.
+
+## 7. Papan Kuis Jeopardy Kelas (Category Scoreboard)
+
+- **Cara main:** Papan kotak berisi 3-4 kategori pelajaran dengan tingkat poin berbeda (100, 200, 300). Kelompok siswa memilih kotak (misalnya "IPA 200") di proyektor, lalu soal terbuka di layar penuh.
+- **Cocok untuk:** SD Kelas 4-6 dan SMP/SMA di layar proyektor kelas.
+- **Pelajaran yang pas:** Review bab gabungan lintas topik sebelum ujian tengah/akhir semester.
+
+## 8. Escape Room / Buka Kunci Rahasia (Code Breaker)
+
+- **Cara main:** Siswa berada di sebuah ruangan/misi (misalnya laboratorium atau perpustakaan tua) dengan 4-5 gembok terkunci. Setiap tantangan yang berhasil dipecahkan memberi 1 digit kode rahasia untuk membuka pintu keluar.
+- **Cocok untuk:** SD Kelas 4-6 dan SMP/SMA.
+- **Pelajaran yang pas:** Teka-teki matematika, logika IPA, literasi membaca, sejarah, informatika.
+
+## 9. Cerita Bercabang / Studi Kasus (Choose Your Path)
+
+- **Cara main:** Siswa berperan sebagai tokoh dalam situasi nyata dan mengambil keputusan dari 2-3 pilihan di setiap adegan. Setiap pilihan memberi konsekuensi langsung dan umpan balik materi.
+- **Cocok untuk:** SD Kelas 4-6 dan SMP/SMA.
+- **Pelajaran yang pas:** PPKn/etika digital, studi kasus IPS/Ekonomi, literasi keuangan, bahasa, keselamatan diri.
