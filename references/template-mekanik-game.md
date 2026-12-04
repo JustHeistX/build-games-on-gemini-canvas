@@ -1,4 +1,4 @@
-# Katalog 9 Mekanik Game Kelas yang Terbukti Berhasil di Gemini Canvas
+# Katalog 11 Mekanik Game Kelas yang Terbukti Berhasil di Gemini Canvas
 
 Gunakan katalog ini di Tahap 2 saat menawarkan 3 pilihan konsep game kepada pengguna. Pilih 3 mekanik yang paling cocok dengan jenjang usia, mata pelajaran, dan perangkat di kelas.
 
@@ -6,11 +6,11 @@ Gunakan katalog ini di Tahap 2 saat menawarkan 3 pilihan konsep game kepada peng
 
 - **Cara main:** Soal muncul di atas layar. Benda berisi pilihan jawaban (balon naik, bintang jatuh, ikan berenang, atau buah) bergerak pelan di layar. Siswa mengetuk benda dengan jawaban yang benar.
 - **Cocok untuk:** PAUD/TK (gerak sangat pelan), SD Kelas 1-6.
-- **Pelajaran yang pas:** Mengenal warna/bentuk/huruf, berhitung cepat, kosakata bahasa Inggris/Arab/Jawa, klasifikasi hewan.
+- **Pelajaran yang pas:** Mengenal warna/bentuk/huruf, berhitung cepat, kosakata bahasa Inggris atau Bahasa Jawa, klasifikasi hewan.
 
 ## 2. Sortir ke Keranjang (Category Sorter)
 
-- **Cara main:** Satu kartu benda/kata/pernyataan muncul di tengah layar. Di bawah ada 2 atau 3 keranjang kategori besar. Siswa mengklik keranjang yang tepat (lebih stabil di proyektor dan HP daripada drag-and-drop).
+- **Cara main:** Satu kartu benda/kata/pernyataan muncul di tengah layar. Di bawah ada 2 atau 3 keranjang kategori besar. Siswa mengklik keranjang yang tepat (lebih stabil di proyektor, HP, dan Google Sites daripada drag-and-drop).
 - **Cocok untuk:** PAUD/TK (2 kategori), SD Kelas 1-6, SMP/SMA (2-3 kategori konsep).
 - **Pelajaran yang pas:** Buah vs sayur, benda padat/cair/gas, herbivora/karnivora/omnivora, fakta vs opini, kata benda/kerja/sifat.
 
@@ -55,3 +55,17 @@ Gunakan katalog ini di Tahap 2 saat menawarkan 3 pilihan konsep game kepada peng
 - **Cara main:** Siswa berperan sebagai tokoh dalam situasi nyata dan mengambil keputusan dari 2-3 pilihan di setiap adegan. Setiap pilihan memberi konsekuensi langsung dan umpan balik materi.
 - **Cocok untuk:** SD Kelas 4-6 dan SMP/SMA.
 - **Pelajaran yang pas:** PPKn/etika digital, studi kasus IPS/Ekonomi, literasi keuangan, bahasa, keselamatan diri.
+
+## 10. Papan Tulis / Tracing Huruf & Angka (Canvas Tracing)
+
+- **Cara main:** Muncul garis putus-putus besar berbentuk huruf, angka, atau bangun datar di papan kanvas. Anak menebalkan garis menggunakan jari (di HP/tablet) atau mouse mengikuti titik panduan. Setelah sebagian besar titik panduan tersentuh, muncul bintang perayaan dan lanjut ke huruf/angka berikutnya.
+- **Cocok untuk:** PAUD & TK (usia 3-6 tahun) serta SD Kelas 1.
+- **Pelajaran yang pas:** Belajar menulis huruf A-Z, angka 1-10, garis zig-zag/lengkung, dan bentuk dasar.
+- **Alasan kuat di Canvas:** Menggunakan HTML5 `<canvas>` dengan pointer events (`pointerdown`, `pointermove`, `pointerup`) + `touch-action: none` sehingga sangat mulus disentuh jari di HP/tablet maupun Google Sites.
+
+## 11. Simulasi & Eksplorasi Interaktif (Hands-On Lab)
+
+- **Cara main:** Siswa tidak sekadar memilih jawaban A/B/C, melainkan memanipulasi objek langsung di layar menggunakan tombol +/- atau slider lalu menekan "Cek Jawaban". Contohnya: memutar jarum jam dinding ke pukul 08.30, mengatur jumlah potongan pizza untuk pecahan 3/4, menyeimbangkan timbangan angka, atau menyusun saklar rangkaian listrik seri/paralel.
+- **Cocok untuk:** SD Kelas 1-6 dan SMP/SMA.
+- **Pelajaran yang pas:** Membaca jam, pecahan, luas/keliling, keseimbangan angka, pencampuran warna, fisika/IPA dasar, grafik sederhana.
+- **Alasan kuat di Canvas:** Memberikan pemahaman konsep yang jauh lebih dalam karena siswa melihat perubahan visual secara langsung saat bereksperimen.
