@@ -1,6 +1,6 @@
 # Build Games on Gemini Canvas
 
-[License: MIT](https://www.google.com/search?q=LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 > **Bilingual Documentation:** [Bahasa Indonesia](#bahasa-indonesia) | [English](#english)
 
@@ -10,11 +10,11 @@ A structured A-to-Z AI skill for designing and building interactive educational 
 
 | PAUD / TK (Ages 3-6) - Tangkap Balon Warna | SD Kelas 1-3 (Grades 1-3) - Petualangan Hitung |
 | :---: | :---: |
-|  |  |
+| ![PAUD/TK Tangkap Balon Warna](assets/preview-tk-balon-warna.jpg) | ![SD Kelas 1-3 Petualangan Hitung Luar Angkasa](assets/preview-sd-petualangan-hitung.jpg) |
 
 **SD Kelas 4-6 & SMP/SMA - Adu Cepat 2 Tim Proyektor Kelas (Classroom Tug-of-War)**
 
-
+![SD Kelas 4-6 Adu Cepat 2 Tim Rantai Makanan](assets/preview-sd-adu-cepat-tim.jpg)
 
 ---
 
@@ -227,4 +227,4 @@ build-games-on-gemini-canvas/
 
 ## License / Lisensi
 
-Released under the [MIT License](https://www.google.com/search?q=LICENSE). Free to use, modify, and share for classrooms and communities.
+Released under the [MIT License](LICENSE). Free to use, modify, and share for classrooms and communities.
